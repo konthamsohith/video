@@ -1,0 +1,199 @@
+.footer {
+  background-color: var(--bg-base);
+  padding: 100px 48px 0 48px;
+  position: relative;
+  overflow: hidden;
+  color: var(--text-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-main-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin-bottom: 64px;
+  gap: 80px;
+}
+
+.footer-newsletter {
+  flex: 0 0 40%;
+}
+
+.footer-heading {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 0 0 40px 0;
+  letter-spacing: -0.5px;
+}
+
+.newsletter-input-group {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 16px;
+  max-width: 300px;
+}
+
+.newsletter-input {
+  background: transparent;
+  border: none;
+  color: var(--text-light);
+  font-size: 0.95rem;
+  font-family: 'Sora', sans-serif;
+  width: 100%;
+  outline: none;
+}
+
+.newsletter-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.newsletter-submit {
+  background: transparent;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.newsletter-submit:hover {
+  transform: translateX(4px);
+}
+
+.footer-info-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 64px;
+  column-gap: 48px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-subheading {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  margin: 0 0 8px 0;
+  font-weight: 600;
+}
+
+.footer-col p,
+.footer-col a {
+  color: var(--text-grey);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  text-decoration: none;
+  transition: color 0.3s;
+  margin: 0;
+}
+
+.footer-col a:hover {
+  color: var(--primary);
+}
+
+.social-links-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 20px;
+  column-gap: 24px;
+}
+
+.social-links-grid a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-icon svg {
+  width: 14px;
+  height: 14px;
+  opacity: 0.6;
+}
+
+.pages-links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Bottom Bar */
+.footer-bottom-bar {
+  width: 100%;
+  max-width: 1200px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 32px 0;
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-grey);
+  font-size: 0.8rem;
+  z-index: 2;
+}
+
+.footer-bottom-bar span {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-bottom-bar span:hover {
+  color: var(--text-light);
+}
+
+/* Giant Brand Logo Background */
+.footer-giant-brand {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+  font-size: 16vw; 
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: rgba(255, 255, 255, 0.02);
+  pointer-events: none;
+  user-select: none;
+  margin-top: -60px;
+  margin-bottom: -4%;
+  line-height: 1;
+}
+
+.giant-logo-icon {
+  width: 14vw;
+  height: 14vw;
+}
+
+@media (max-width: 900px) {
+  .footer-main-container {
+    flex-direction: column;
+    gap: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-info-grid {
+    grid-template-columns: 1fr;
+    row-gap: 48px;
+  }
+  .footer-bottom-bar {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+  }
+  .footer-giant-brand {
+    font-size: 24vw;
+  }
+  .giant-logo-icon {
+    width: 20vw;
+    height: 20vw;
+  }
+}

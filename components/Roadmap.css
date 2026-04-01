@@ -1,0 +1,227 @@
+.roadmap-section {
+  padding: 120px 0;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.roadmap-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  padding: 0 48px;
+}
+
+.roadmap-left {
+  flex: 0 0 40%;
+}
+
+.roadmap-left .accent-subtitle {
+  color: var(--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.roadmap-left .section-title {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.roadmap-desc {
+  color: var(--text-grey);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 24px;
+  max-width: 90%;
+}
+
+.roadmap-right {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-right: 24px;
+}
+
+.carousel-arrow {
+  background: transparent;
+  border: none;
+  color: var(--text-grey);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.carousel-arrow:hover {
+  color: var(--text-light);
+}
+
+.carousel-track-container {
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none; /* Firefox */
+  padding-bottom: 16px; /* spacing for possible native scrollbars if visible */
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.carousel-card-wrapper {
+  flex: 0 0 calc(52% - 12px); /* show ~1.9 cards to hint there is more */
+  scroll-snap-align: start;
+}
+
+.carousel-card {
+  background: #050505;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 64px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  position: relative;
+  border-radius: 4px; /* subtle rounding from screenshot */
+  overflow: hidden;
+}
+
+.card-top-accent {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 2px;
+  background: var(--primary);
+  opacity: 0.8;
+  box-shadow: 0 0 20px 4px rgba(206, 73, 1, 0.8);
+}
+
+.card-icon-wrapper {
+  position: relative;
+  margin-top: 16px;
+  margin-bottom: 40px;
+  display: inline-block;
+}
+
+.icon-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, rgba(206, 73, 1, 0.6) 0%, rgba(0, 0, 0, 0) 60%);
+  z-index: 1;
+}
+
+.step-icon {
+  position: relative;
+  z-index: 2;
+  color: #F0A07A; /* light creamy orange for icons */
+}
+
+.carousel-card h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-light);
+  margin: 0 0 16px 0;
+}
+
+.carousel-card p {
+  color: var(--text-grey);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.carousel-enroll-wrapper {
+  flex: 0 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-snap-align: center;
+}
+
+.carousel-enroll-btn {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.carousel-enroll-btn:hover {
+  color: var(--primary);
+}
+
+.carousel-indicators {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 32px;
+  padding-right: 64px; /* Align with the edge of the second card roughly */
+}
+
+.indicator-dot {
+  width: 8px;
+  height: 8px;
+  background: rgba(206, 73, 1, 0.2);
+  cursor: pointer;
+  border-radius: 1px;
+  transition: background 0.3s;
+}
+
+.indicator-dot.active {
+  background: var(--primary);
+}
+
+@media (max-width: 900px) {
+  .roadmap-container {
+    flex-direction: column;
+    padding: 0 24px;
+  }
+  .roadmap-left {
+    text-align: center;
+  }
+  .roadmap-desc {
+    margin: 24px auto 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .carousel-card-wrapper {
+    flex: 0 0 85%; /* show 1 main card and hint of next */
+  }
+  .carousel-controls {
+    justify-content: center;
+    padding-right: 0;
+  }
+  .carousel-indicators {
+    justify-content: center;
+    padding-right: 0;
+  }
+}
